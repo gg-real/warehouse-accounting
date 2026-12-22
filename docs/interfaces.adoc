@@ -24,12 +24,12 @@
 
 [[figure-13]]
 
-image::images/figure-13-main-interface.png[Figure 13 main interface, align="center", width="90%"]
+image::..images/figure-13-main-interface.png[Figure 13 main interface, align="center", width="90%"]
 
 Рисунок 13 – Макет интерфейса ИС складского учета
 
 [[figure-14]]
 
-image::images/figure-14-document-editor.png[Figure 14 document editor, align="center", width="90%"]
+image::..images/figure-14-document-editor.png[Figure 14 document editor, align="center", width="90%"]
 
 Рисунок 14 – Макет окна редактора документов
