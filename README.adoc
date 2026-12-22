@@ -5,16 +5,16 @@
 == Содержание
 
 * xref:docs/methodology.adoc[1. Методология организации работы склада]
-* xref:business-logic.adoc[2. Описание бизнес-логики]
-** xref:business-logic.adoc#idef0[2.1. Диаграммы IDEF0]
-** xref:business-logic.adoc#dfd[2.2. Диаграммы потоков данных DFD]
-** xref:business-logic.adoc#idef3[2.3. Диаграммы IDEF3]
-** xref:business-logic.adoc#use-cases[2.4. Диаграмма вариантов использования (UML)]
-** xref:business-logic.adoc#activity-diagram[2.5. Диаграмма деятельности]
-** xref:business-logic.adoc#class-diagram[2.6. Диаграмма классов]
-** xref:business-logic.adoc#sequence-diagram[2.7. Диаграмма последовательности]
-** xref:business-logic.adoc#state-diagram[2.8. Диаграмма состояний]
-* xref:interfaces.adoc[3. Описание пользовательской части программного продукта]
+* xref:docs/business-logic.adoc[2. Описание бизнес-логики]
+** xref:docs/business-logic.adoc#idef0[2.1. Диаграммы IDEF0]
+** xref:docs/business-logic.adoc#dfd[2.2. Диаграммы потоков данных DFD]
+** xref:docs/business-logic.adoc#idef3[2.3. Диаграммы IDEF3]
+** xref:docs/business-logic.adoc#use-cases[2.4. Диаграмма вариантов использования (UML)]
+** xref:docs/business-logic.adoc#activity-diagram[2.5. Диаграмма деятельности]
+** xref:docs/business-logic.adoc#class-diagram[2.6. Диаграмма классов]
+** xref:docs/business-logic.adoc#sequence-diagram[2.7. Диаграмма последовательности]
+** xref:docs/business-logic.adoc#state-diagram[2.8. Диаграмма состояний]
+* xref:docs/interfaces.adoc[3. Описание пользовательской части программного продукта]
 
 == Назначение проекта
 
