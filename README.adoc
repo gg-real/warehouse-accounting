@@ -4,7 +4,7 @@
 
 == Содержание
 
-* xref:methodology.adoc[1. Методология организации работы склада]
+* xref:docs/methodology.adoc[1. Методология организации работы склада]
 * xref:business-logic.adoc[2. Описание бизнес-логики]
 ** xref:business-logic.adoc#idef0[2.1. Диаграммы IDEF0]
 ** xref:business-logic.adoc#dfd[2.2. Диаграммы потоков данных DFD]
