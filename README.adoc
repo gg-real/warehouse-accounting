@@ -58,4 +58,3 @@ asciidoctor -D builds README.adoc methodology.adoc business-logic.adoc event-flo
 * link:business-logic.adoc[Бизнес-логика и диаграммы]
 * link:event-flow.adoc[Поток событий оформления поставок]
 * link:interfaces.adoc[Пользовательская часть и интерфейсы]
-```
