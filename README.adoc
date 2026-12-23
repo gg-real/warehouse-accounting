@@ -45,7 +45,7 @@
 
 [source,shell]
 ----
-asciidoctor -D builds README.adoc methodology.adoc business-logic.adoc event-flow.adoc interfaces.adoc
+asciidoctor -D builds docs/methodology.adoc docs/business-logic.adoc docs/event-flow.adoc docs/interfaces.adoc
 ----
 
 Сгенерированные HTML-файлы будут помещены в каталог `builds/`.
