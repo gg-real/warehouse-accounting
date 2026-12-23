@@ -45,7 +45,14 @@
 
 [source,shell]
 ----
-asciidoctor -D builds docs/methodology.adoc docs/business-logic.adoc docs/event-flow.adoc docs/interfaces.adoc
+New-Item -ItemType Directory -Force builds
+New-Item -ItemType Directory -Force builds\docs
+New-Item -ItemType Directory -Force builds\images
+
+asciidoctor -D builds README.adoc
+asciidoctor -D builds\docs docs\methodology.adoc docs\business-logic.adoc docs\event-flow.adoc docs\interfaces.adoc
+
+Copy-Item images\* builds\images -Recurse -Force
 ----
 
 Сгенерированные HTML-файлы будут помещены в каталог `builds/`.
